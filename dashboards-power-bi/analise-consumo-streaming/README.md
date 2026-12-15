@@ -141,7 +141,7 @@ O dashboard recebeu uma identidade visual própria, inspirada na estética de pl
 
 ## 🖼️ Visualização do Dashboard
 
-<img width="1249" height="701" alt="Captura de tela de 2026-12-15 19-55-09" src="https://github.com/user-attachments/assets/6e11061e-3b51-4ca8-b65f-65800ee85453" />
+<img width="1249" height="701" alt="Captura de tela de 2026-12-15 20-04-44" src="https://github.com/user-attachments/assets/407dec8e-406f-4bd4-848f-10af7680d977" />
 
 ---
 
