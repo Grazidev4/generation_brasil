@@ -162,7 +162,8 @@ O dashboard recebeu uma identidade visual própria, inspirada no turismo brasile
 
 ## 🖼️ Visualização do Dashboard
 
-<img width="1367" height="768" alt="Captura de tela de 2026-12-15 16-17-44" src="https://github.com/user-attachments/assets/2c5f0ae7-5925-477d-ae88-d1dd5ed575f5" />
+<img width="1273" height="713" alt="Captura de tela de 2026-12-15 20-12-32" src="https://github.com/user-attachments/assets/d8b957bc-d1e7-4a18-aaf6-2183ea7f9c26" />
+
 
 
 ---
